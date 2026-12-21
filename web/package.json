@@ -13,15 +13,15 @@
   },
   "dependencies": {
     "maplibre-gl": "^6.22.0",
-    "next": "^16.5.1",
+    "next": "^16.5.3",
     "plotly.js-dist-min": "^4.3.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "@types/plotly.js": "^3.0.15",
-    "@types/react": "^19.3.3",
+    "@types/plotly.js": "^3.0.16",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.0.3",
     "typescript": "^5.7.3"
   }
